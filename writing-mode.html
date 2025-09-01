@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        body {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        div {
+            padding: 0px;
+            margin: 0px;
+            background-color: pink;
+        }
+
+        p {
+            margin: 0px;
+            text-align: justify;
+        }
+
+        .artikel1 {
+            height: 200px;
+            background-color: aquamarine;
+            width: 200px;
+            /*top right bottom left*/
+            padding: 10px 20px 10px 20px;
+            /*top right bottom left*/
+
+            margin: 10px 20px 10px 20px;
+            /*top right-left bottom*/
+            /* padding: 10px 20px 10px; */
+            border-style: solid;
+            border-radius: 5px;
+            border-width: 10px;
+            border-radius: 20px 0px 20px 0px;
+            writing-mode: vertical-rl;
+        }
+
+        .artikel2 {
+            height: 150px;
+            width: 300px;
+            /*margin di ambil nilai yang paling tinggi*/
+            margin: 30px 20px 10px 20px;
+            border-left-style: solid;
+            border-left-width: 2px;
+            border-right-style: solid;
+            border-right-width: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="artikel1">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Praesentium numquam sed maiores, eaque vel facilis
+            explicabo deleniti nam qui. Libero dicta ipsa, reprehenderit quasi eius tempora officiis id adipisci illum!
+        </p>
+    </div>
+    <div class="artikel2">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla rem sint illum totam, alias est perspiciatis
+            molestiae saepe temporibus ipsam aliquid vero eius quo vel, autem enim! Deleniti, voluptate a.</p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinator</title>
+    <style>
+        /* Semua baris sejajar baris div di pilih */
+        div~p {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <p>Ini contoh</p>
+    <div>
+        <article>
+            <p>Ini tidak Dipilih</p>
+        </article>
+
+        <p>Ini Dipilih</p>
+    </div>
+    <p>Ini dipilih</p>
+    <p>Ini dipilih</p>
+
+</body>
+
+</html>

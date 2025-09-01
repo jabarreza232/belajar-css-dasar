@@ -1,0 +1,20 @@
+@layer a {
+    h1 {
+        color: red;
+    }
+
+    h2 {
+        color: blue;
+    }
+}
+
+@layer b {
+    h1 {
+        color: pink;
+    }
+
+    h2 {
+        color: green;
+    }
+
+}
